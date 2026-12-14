@@ -1,0 +1,19 @@
+# data, outputs and weights never go into this repo
+__pycache__/
+*.pyc
+.venv*/
+data/
+runs/
+logs/
+*.log
+*.jsonl
+*.json
+*.parquet
+*.csv
+*.safetensors
+*.gguf
+*.npz
+coding/STOP_GEN
+evals/harness/instruction_following_eval/
+.env
+.DS_Store

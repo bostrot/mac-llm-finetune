@@ -1,0 +1,24 @@
+# What the scripts in this repo import, with the versions they were run with.
+# Python 3.11+ on Apple Silicon (macOS). Install only the groups you need.
+
+# Build, FP16 conversion, training, adapter export (build_pi.py, fp16/, train/, coding/scripts/export_peft.py)
+numpy>=2.3
+mlx>=0.32.5
+mlx-vlm>=0.8.1
+safetensors>=0.8.0
+# oMLX (OpenAI-compatible MLX server) is also imported by build_pi.py and train/qwen4_train_common.py
+# (oQ quantizer and its patched Qwen4 model code). Install it as documented upstream (e.g. Homebrew);
+# it brings its own mlx, mlx-lm and mlx-vlm. See README.
+
+# SFT data preparation (coding/scripts/prep_sft.py)
+transformers>=5.25
+
+# Evaluation harness (evals/harness/)
+bfcl-eval>=2026.3.23
+evalplus>=0.3.1
+math-verify>=0.9.0
+# IFEval: Google's instruction_following_eval package (see README) needs absl-py, langdetect, nltk, immutabledict
+
+# SWE tasks (coding/scripts/swegym_gen.py, swe_eval.py)
+pyarrow>=26.0
+swebench>=4.0.4
