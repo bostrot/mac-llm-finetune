@@ -119,6 +119,9 @@ python scripts/swe_eval.py Qwen4-35B-A3B-Pi-Agent-v4-oQ4e-mtp runs/swe_pi
 - **Private data and the scripts that only make sense with it**: the training and test data from my own app's repository, the private data for the GRPO experiment, and the generators for them.
 - **Sampling scripts for the DPO and GRPO pools** (`make_pairs.py` and `train_grpo.py` expect their JSONL formats; see the docstrings).
 
+## Chat
+Questions or ideas? Join the Matrix room for all bostrot projects: [#bostrot:matrix.aachen.dev](https://matrix.to/#/#bostrot:matrix.aachen.dev). Please report bugs as issues.
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE). The datasets, models and tools these scripts use have their own licences.
